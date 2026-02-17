@@ -1,0 +1,4 @@
+project_id = "muhnpnrxogmzsgrcvyhr"
+
+[functions.process-menu]
+verify_jwt = false
